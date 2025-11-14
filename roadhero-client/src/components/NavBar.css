@@ -1,0 +1,11 @@
+.rh-navbar { display:flex; align-items:center; justify-content:space-between; padding:12px 18px; background: linear-gradient(90deg,#0f172a 0%, #0b3a66 50%, #0f172a 100%); color:#fff; }
+.rh-left { display:flex; gap:12px; align-items:center; }
+.rh-brand-badge { width:48px;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff7a18,#af002d);font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,0.25); }
+.brand-title { font-weight:700; font-size:1.05rem; }
+.brand-sub { font-size:0.8rem; color:rgba(255,255,255,0.8); margin-top:2px; }
+.rh-right { display:flex; gap:12px; align-items:center; }
+.rh-user-info { text-align:right; margin-right:6px; }
+.user-name { font-weight:600; }
+.points-bubble { background: linear-gradient(90deg,#ffd86b,#ff7a18); padding:6px 10px; border-radius:999px; font-weight:700; color:#111; box-shadow:0 6px 12px rgba(255,122,24,0.18); }
+.rh-logout-btn { background:linear-gradient(90deg,#ff5f6d,#ffc371); border:none; padding:8px 12px; border-radius:8px; font-weight:700; cursor:pointer; }
+@media (max-width:600px){ .brand-sub{display:none;} .rh-user-info{display:none;} }

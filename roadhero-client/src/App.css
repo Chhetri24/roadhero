@@ -1,0 +1,54 @@
+/* App.css - global styling and layout */
+* { box-sizing: border-box; font-family: "Segoe UI", Roboto, Arial, sans-serif; }
+body { background: linear-gradient(180deg,#f3f6fb,#eef2f7); margin:0; color:#0f172a; }
+
+/* container */
+.container { max-width:1100px; margin:20px auto; padding:0 12px; }
+
+/* cards */
+.card { background:#fff; border-radius:10px; padding:14px; box-shadow: 0 8px 26px rgba(13, 38, 59, 0.06); }
+
+/* buttons */
+.btn { padding:8px 12px; border-radius:8px; border:1px solid #0f172a; background:#fff; cursor:pointer; font-weight:600; }
+.btn.ghost { background:#f8fafc; }
+.btn-primary { background: linear-gradient(90deg,#0d6efd,#0b5ed7); border:none; color:white; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:700; box-shadow:0 10px 24px rgba(11,94,215,0.12);}
+.btn-primary:hover { transform:translateY(-2px); }
+
+/* forms */
+.form-control { padding:10px 12px; border-radius:8px; border:1px solid #e6eef6; }
+
+/* NavBar styles in separate file, App.css covers rest */
+
+/* HERO row (person page) */
+.hero-row { display:flex; gap:12px; align-items:center; margin-bottom:12px; }
+.hero-img { width:120px; height:120px; object-fit:cover; border-radius:8px; }
+.hero-center { flex:1; padding:12px; }
+
+/* form layout */
+.form-card .form-row { display:flex; gap:12px; align-items:flex-start; margin-top:12px; }
+.left-col { flex:0 0 300px; }
+.right-col { flex:1; }
+
+/* previews */
+.preview img { width:100%; max-width:260px; border-radius:8px; margin-top:8px; }
+
+/* report card styles */
+.report-card { display:flex; gap:12px; padding:12px; border-radius:10px; background:#fff; box-shadow:0 8px 20px rgba(2,6,23,0.04); }
+.report-left { flex:0 0 240px; }
+.report-photo { width:100%; height:160px; object-fit:cover; border-radius:8px; cursor:pointer; background:#f3f4f6; }
+.report-right { flex:1; display:flex; flex-direction:column; gap:8px; }
+
+/* severity looks */
+.sev-dot { width:14px; height:14px; border-radius:50%; display:inline-block; box-shadow:0 4px 10px rgba(0,0,0,0.12); }
+.sev-green { background:#2a9d8f; }   /* low -> green */
+.sev-yellow { background:#f4a261; }  /* medium -> yellow */
+.sev-blue { background:#1e90ff; }    /* high -> blue */
+.sev-badge { padding:6px 12px; border-radius:999px; background:#f1f5f9; font-weight:700; }
+
+/* responsive */
+@media (max-width:860px){
+  .hero-img { display:none; }
+  .form-card .form-row { flex-direction:column; }
+  .report-card { flex-direction:column; }
+  .report-left { width:100%; max-width:none; }
+}
